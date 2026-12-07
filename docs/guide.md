@@ -1,7 +1,7 @@
 # finance-codec guide
 
 Strict versioned JSON and CSV interchange for exact quantities and journals.
-March 0.5.0; finance-codec 0.1.0. No file or network IO occurs inside this library.
+March 0.9.0; finance-codec 0.1.0. No file or network IO occurs inside this library.
 
 ## Install
 
@@ -16,7 +16,7 @@ finance-codec = "0.1.0"
 
 Run `forge deps`; commit your application's lockfile. Core and ledger are listed
 explicitly for examples using their domain APIs. Pin `.march-version` to
-`v0.5.0`, installing with `forge toolchain install v0.5.0`.
+`v0.9.0`, installing with `forge toolchain install v0.9.0`.
 Crypto is not a production dependency and is not needed for this guide.
 
 ## Quickstart: JSON and CSV without losing exactness
