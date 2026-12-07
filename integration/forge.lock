@@ -8,12 +8,12 @@ version = 2
 value = "sha256:55456516b9d323f28ae30524703069b7ba8e1c2fbe7c637479dfa5ccc8ed5d10"
 
 [toolchain]
-version = "v0.5.0"
+version = "v0.9.0"
 
 [[package]]
 name   = "finance-codec"
 source = "path:.."
-hash   = "sha256:d71bcf629eb02b4681bdc558898f195219fe6c8e85fefe64bbb12b649c885a05"
+hash   = "sha256:bff79f697286f2a7288f5a2612f1f2433a5bef0792a84be0630781e98fba2f2f"
 
 [[package]]
 name   = "finance-crypto"
